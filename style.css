@@ -1,0 +1,113 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    margin: 1rem 0;
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #ff4d6d;
+    text-shadow: 2px 2px 0 #fff, 4px 4px 0 #ff9eaa;
+}
+
+/* Boards container */
+.boards-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    flex: 1;
+    padding: 1rem;
+}
+
+/* Each board section */
+.board-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* The 5x5 board */
+.board {
+    display: grid;
+    grid-template-columns: repeat(5, 60px);
+    grid-template-rows: repeat(5, 60px);
+    gap: 6px;
+}
+
+/* Each cell */
+.cell {
+    width: 60px;
+    height: 60px;
+    background: #fff;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: transform 0.15s ease, background 0.2s ease;
+}
+
+.cell:hover {
+    transform: scale(1.1);
+    background: #ffdde1;
+}
+
+/* Blurred computer board */
+.blurred {
+    filter: blur(6px);
+}
+
+/* Separator for turns */
+#separator {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #444;
+    background: #fff;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Footer */
+footer {
+    margin: 2rem 0;
+}
+
+#start-btn {
+    padding: 0.8rem 1.6rem;
+    border: none;
+    border-radius: 10px;
+    background: #ff4d6d;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#start-btn:hover {
+    background: #ff1e4d;
+}

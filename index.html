@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bingo</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <h1 class="title">🎉 BINGO 🎉</h1>
+    </header>
+    <section id="info"></section>
+
+    <main class="boards-container">
+        <!-- User Board -->
+        <section class="board-section">
+            <h2>You</h2>
+            <div class="board" id="user-board">
+                <!-- 25 cells, numbers will be filled by JS -->
+            </div>
+        </section>
+
+        <!-- Vertical Separator -->
+        <div id="separator">
+        </div>
+
+        <!-- Computer Board -->
+        <section class="board-section">
+            <h2>Computer</h2>
+            <div class="board blurred" id="computer-board">
+                <!-- 25 blurred cells -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <button id="start-btn">Start Game</button>
+    </footer>
+    <script src="script.js" />
+</body>
+
+</html>
